@@ -1,0 +1,26 @@
+name: Blackjack
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  deal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Deal a new hand
+        run: node blackjack/profile.mjs
+
+      - name: Update profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- README.md blackjack/
+          git commit -m "Deal a new blackjack hand"
+          git push
