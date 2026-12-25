@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+<!-- blackjack:start -->
+<p align="center">
+  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=15-7-5"><img width="100%" src="./blackjack/table-15-7-5.svg" alt="Блэкджек. У вас 11, дилер показывает 6. Открыть раздачу"></a><br>
+  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=15-7-5&amp;move=hit"><img width="34%" src="./blackjack/hit.svg" alt="Взять карту"></a>
+  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=15-7-5&amp;move=stand"><img width="34%" src="./blackjack/stand.svg" alt="Пас"></a><br>
+  <a href="https://danya-negodyaev.github.io/danya-negodyaev/">Случайная раздача</a>
+</p>
+<!-- blackjack:end -->
