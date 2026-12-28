@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 
 <!-- blackjack:start -->
 <p align="center">
-  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=9-6-18"><img width="100%" src="./blackjack/table-9-6-18.svg" alt="Блэкджек. У вас 17, дилер показывает 6. Открыть раздачу"></a><br>
-  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=9-6-18&amp;move=hit"><img width="34%" src="./blackjack/hit.svg" alt="Взять карту"></a>
-  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=9-6-18&amp;move=stand"><img width="34%" src="./blackjack/stand.svg" alt="Пас"></a><br>
+  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=17-7-34"><img width="100%" src="./blackjack/table-17-7-34.svg" alt="Блэкджек. У вас 13, дилер показывает 9. Открыть раздачу"></a><br>
+  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=17-7-34&amp;move=hit"><img width="34%" src="./blackjack/hit.svg" alt="Взять карту"></a>
+  <a href="https://danya-negodyaev.github.io/danya-negodyaev/#cards=17-7-34&amp;move=stand"><img width="34%" src="./blackjack/stand.svg" alt="Пас"></a><br>
   <a href="https://danya-negodyaev.github.io/danya-negodyaev/">Случайная раздача</a>
 </p>
 <!-- blackjack:end -->
